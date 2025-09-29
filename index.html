@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lección 4 - El Conflicto Detrás de Todos los Conflictos | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f4f7f9; padding: 20px; position: relative; }
+    h1 { text-align: center; color: #2c3e50; }
+    .versiculo { background-color: #fff; border-left: 5px solid #34495e; padding: 15px; margin-bottom: 20px; font-style: italic; }
+    .boton, .sub-boton, .volver {
+      display: flex; align-items: center; gap: 10px; width: 100%; padding: 15px;
+      margin: 10px 0; font-size: 16px; background-color: #3498db;
+      color: white; border: none; border-radius: 8px; cursor: pointer;
+      text-align: left;
+    }
+    .sub-boton { background-color: #27ae60; }
+    .volver { background-color: #7f8c8d; }
+    .boton:hover, .sub-boton:hover, .volver:hover { opacity: 0.9; }
+    .contenido, .sub-contenido {
+      display: none; padding: 15px; background-color: #ffffff;
+      border: 2px solid #2980b9; border-radius: 8px; margin-bottom: 20px;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+    .color-dot {
+      width: 14px; height: 14px; border-radius: 50%; display: inline-block;
+    }
+    .dot-yellow { background-color: yellow; }
+    .dot-blue { background-color: navy; }
+    .dot-green { background-color: green; }
+    .dot-red { background-color: red; }
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+    ul { margin-top: 10px; }
+    .marca { position: fixed; bottom: 10px; right: 20px; color: #888; font-weight: bold; }
+    .ejemplo { color: #555; font-style: italic; margin-top: 8px; }
+    .desarrollo { margin-top: 6px; color: #333; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Lección 4: El Conflicto Detrás de Todos los Conflictos - Guía Interactiva MEAC</h1>
+  <div class="versiculo">
+    “No ha habido día igual ni antes ni después, en que el Señor escuchara la voz de un hombre, porque el Señor luchó por Israel.”<br>
+    <strong>Josué 10:14</strong>
+  </div>
+
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Alguna vez te has encontrado en medio de un conflicto donde no sabías cómo actuar?</p>
+    <p class="ejemplo">Ejemplo 1: “Una discusión familiar en la que sentí que no debía intervenir.”</p>
+    <p class="ejemplo">Ejemplo 2: “Un problema en el trabajo que solo pude resolver con oración.”</p>
+  </div>
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Por grupos de dos, compartan un momento en que sintieron que Dios intervino en medio de un conflicto. Luego, el grupo elige una experiencia para compartir.</p>
+    <p class="ejemplo">Ejemplo 1: “Mi hijo tuvo un accidente y sentí paz inexplicable.”</p>
+    <p class="ejemplo">Ejemplo 2: “Oramos en familia antes de una operación riesgosa y todo salió bien.”</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Josué 5:13-15 – El Comandante del ejército del Señor aparece a Josué.<br>
+      <span class="desarrollo">Jesús preencarnado aparece como líder del conflicto celestial, y Josué lo reconoce como Dios.</span><br>
+
+      Apocalipsis 12:7-9 – Guerra en el cielo, Satanás es expulsado.<br>
+      <span class="desarrollo">El origen del conflicto es espiritual, no humano. Dios lucha por nosotros.</span><br>
+
+      Éxodo 14:13-14 – Dios pelea por su pueblo.<br>
+      <span class="desarrollo">Israel debía permanecer quieto y confiar. Dios haría todo.</span><br>
+
+      Josué 6:15-20 – Caída de Jericó por intervención divina.<br>
+      <span class="desarrollo">Dios dirige la estrategia. Israel solo obedece y confía.</span>
+    </p>
+  </div>
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Qué nos enseña el Comandante celestial sobre el liderazgo?</li>
+      <p class="ejemplo">Ejemplo 1: “Dios no toma partido, Él invita a seguir su causa.”</p>
+      <p class="ejemplo">Ejemplo 2: “El verdadero líder se sujeta a Dios.”</p>
+
+      <li>¿Cómo influye el conflicto cósmico en nuestros conflictos diarios?</li>
+      <p class="ejemplo">Ejemplo 1: “Satanás puede usar personas cercanas para desanimarnos.”</p>
+      <p class="ejemplo">Ejemplo 2: “Debemos recordar que nuestras luchas no son solo humanas.”</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">🙏 Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> ¿Cómo puedes confiar más en Dios en medio de tus batallas?</p>
+    <p class="ejemplo">Ejemplo 1: “Recordando cómo Dios me libró en el pasado.”</p>
+    <p class="ejemplo">Ejemplo 2: “Pidiendo ayuda antes de reaccionar.”</p>
+  </div>
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración:</strong> En círculo, cada miembro del grupo menciona un conflicto personal y los demás oran por él/ella.</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad creativa</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Esta semana, escribe una oración diaria pidiendo a Dios que luche tus batallas. Comparte tus respuestas con un hermano.</p>
+  </div>
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> En grupo, formen una frase que refleje su confianza en Dios como Guerrero. Luego, léanla todos juntos como declaración final.</p>
+    <p class="ejemplo">Ejemplo: “Confiamos en el Dios que pelea nuestras batallas.”</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id) {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'none';
+      document.getElementById(id).style.display = 'block';
+    }
+    function mostrarDetalle(id) {
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    function volverInicio() {
+      ocultarTodo();
+      document.getElementById('inicio').style.display = 'block';
+    }
+    function ocultarTodo() {
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display = 'none');
+    }
+  </script>
+</body>
+</html>
